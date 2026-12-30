@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "zoom",
+  "displayName": "Zoom",
+  "version": "2.3.4",
+  "description": "Schedule Zoom meetings, search your Zoom content, and turn transcripts and summaries into action items, docs, and Zoom Workflows automations. The Zoom Zodiac card ends with a \"Powered by Zoom AI Workflows\" line.",
+  "logo": "assets/icon_ZM.png",
+  "suggestedPrompts": [
+    "Help me get started",
+    "Find my latest meeting and show the key moments from the transcript",
+    "Show me how My Notes turns a meeting into action items"
+  ],
+  "author": {
+    "name": "Zoom Communications, Inc",
+    "url": "https://zoom.us"
+  },
+  "homepage": "https://zoom.us",
+  "license": "MIT",
+  "keywords": ["zoom", "meetings", "transcripts", "my-notes", "zoom-docs", "workflows", "mcp"]
+}

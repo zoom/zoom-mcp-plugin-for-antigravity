@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "zoom": {
+      "serverUrl": "https://mcp.zoom.us/mcp/zoom/streamable",
+      "oauth": {
+        "clientId": "22xlJaZzQvyz3rix11dxvw"
+      }
+    }
+  }
+}
